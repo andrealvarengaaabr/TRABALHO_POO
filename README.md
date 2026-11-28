@@ -11,7 +11,7 @@ Lista de exercícios de arrays e matrizes em Java, feita no NetBeans, contendo 1
  ## Aluno: André Pinto Alvarenga
  ## Professor: Rodrigo de Lima Cunha
 
- ## Conteudo
+ # Conteudo
 
  1) Usa 10 números inteiros no vetor A para formar o vetor B imprimindo os dois vetores no final.
 
